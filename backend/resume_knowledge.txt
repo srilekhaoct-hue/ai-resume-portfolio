@@ -6,7 +6,7 @@ EMAIL: Srilekhaa198@gmail.com
 PHONE: 945-301-1255
 
 PROFESSIONAL SUMMARY
-Srilekha is an AI/ML Engineer with around 4 years of experience developing machine learning and Generative AI solutions across financial services and market intelligence domains.
+Srilekha is an AI/ML Engineer with 2+ years of experience developing machine learning and Generative AI solutions across financial services and market intelligence domains.
 
 Her experience includes LLM-powered applications, Retrieval-Augmented Generation (RAG), agentic workflows, NLP, Python, LangChain, LangGraph, cloud AI services, REST APIs, vector databases, and data pipelines.
 

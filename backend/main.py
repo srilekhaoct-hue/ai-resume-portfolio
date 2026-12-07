@@ -42,7 +42,7 @@ RESUME_KNOWLEDGE = [
     ),
     (
         ["experience", "work history", "professional background"],
-        "Srilekha has around four years of experience in AI and machine "
+        "Srilekha has 2+ years of experience in AI and machine "
         "learning. She has worked as an AI Engineer at American Unit Inc. "
         "and previously as a Jr. AI/ML Engineer at American Unit Pvt. Limited."
     ),

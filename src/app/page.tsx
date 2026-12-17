@@ -29,7 +29,7 @@ const experience = [
     role: "Jr. AI/ML Engineer",
     company: "American Unit Pvt. Limited",
     location: "Hyderabad, India",
-    date: "Feb 2021 – Dec 2023",
+    date: "July 2023 – Dec 2023",
     points: [
       "Developed data pipelines using AWS Glue, EMR, and Apache Spark.",
       "Built NLP and machine learning workflows for text analytics and predictive insights.",
@@ -236,7 +236,7 @@ export default function Home() {
 
           <div className="mt-8 rounded-3xl border border-[#bfdbfe] bg-[#f0f9ff] p-8 shadow-sm md:p-10">
             <p className="max-w-4xl leading-9 text-[#1e3a8a]">
-              AI/ML Engineer with around 2+ years of experience developing
+              AI/ML Engineer with around 2 years of experience developing
               machine learning and generative AI solutions. My work includes
               LLM applications, retrieval-augmented generation, agentic
               workflows, natural language processing, and scalable data

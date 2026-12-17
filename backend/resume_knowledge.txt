@@ -6,7 +6,7 @@ EMAIL: Srilekhaa198@gmail.com
 PHONE: 945-301-1255
 
 PROFESSIONAL SUMMARY
-Srilekha is an AI/ML Engineer with 2+ years of experience developing machine learning and Generative AI solutions across financial services and market intelligence domains.
+Srilekha is an AI/ML Engineer with 2 years of experience developing machine learning and Generative AI solutions across financial services and market intelligence domains.
 
 Her experience includes LLM-powered applications, Retrieval-Augmented Generation (RAG), agentic workflows, NLP, Python, LangChain, LangGraph, cloud AI services, REST APIs, vector databases, and data pipelines.
 
@@ -34,7 +34,7 @@ Python, LangChain, LangGraph, RAG, LLMs, AWS Bedrock, Amazon OpenSearch, FastAPI
 2. Jr. AI/ML Engineer
 Company: American Unit Pvt Limited
 Location: Hyderabad, India
-Dates: February 2021 – December 2023
+Dates: July 2023 – December 2023
 
 Responsibilities:
 - Contributed to distributed ETL pipelines using AWS Glue, Amazon EMR, and Apache Spark.
